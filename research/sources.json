@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Google Maps public name and NAP directly verified in browser",
+    "source": "https://www.google.com/maps?cid=381058408919907964",
+    "csvName": "祗園白川 なみ里",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:30, 17:00-22:30",
+      "月曜日の営業時間": "17:00-22:30",
+      "火曜日の営業時間": "12:00-14:30, 17:00-22:30",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "17:00-22:30",
+      "金曜日の営業時間": "12:00-14:30, 17:00-22:30",
+      "土曜日の営業時間": "12:00-14:30, 17:00-22:30"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=381058408919907964",
+    "https://www.gion-namisato.jp/",
+    "https://www.gion-namisato.jp/menu/",
+    "https://www.gion-namisato.jp/about/"
+  ],
+  "photoSource": {
+    "folder": "10QTRIhC_PoedIXnOPU_Yi5VInUmmwQM5",
+    "hero": {
+      "driveId": "1R7O2fibX4T5GnBtKmZB-4s4VXZ02UqQ_",
+      "title": "IMG_9952.PNG",
+      "width": 1179,
+      "height": 1506
+    },
+    "detail": {
+      "driveId": "1BYW4b-LeYIPfRKNLYwrJhEblQGFcJ8u8",
+      "title": "IMG_9951.PNG",
+      "width": 1179,
+      "height": 1545
+    }
+  },
+  "omissions": [
+    "公式で直接確認できない昼のおまかせ会席の「前日まで」という予約締切は掲載しない。通常時間はGoogle CSVを採用。",
+    "InstagramはGoogleマップの店舗オーナー投稿とのURL一致を確認したが、プロフィールの直接表示はweb取得制限により未確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
